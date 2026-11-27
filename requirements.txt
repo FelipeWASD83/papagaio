@@ -1,0 +1,4 @@
+# PyTorch com CUDA 12.8 (precisa disso pra RTX 50xx):
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+numpy
